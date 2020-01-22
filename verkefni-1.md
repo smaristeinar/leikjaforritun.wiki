@@ -17,10 +17,14 @@ prefabs, stillingar gerðar á prefabs er settar á alla aðra prefabs.
 eins og að setja variable name
 7.
 a. Scene view er hluti unity þar sem þú sér borðið verða til og stillr og raðar inná
+
 b. Game view er hluti unity þar sem þú sér hvernig leikurinn spilast eða með öðrum
 orðum beint út úr cameruni.
+
 c. Í project gluggan getur séð alla asseta sem leikurinn á sem heild.
+
 d. Hierarchy er svæðið þar sem þú sér alla hlutina sem eru inn í senuni þinniþ
+
 e. Inspectorinn er þar sem þú getur séð alla compentana sem tengjast hlutinum
 sem þú ert búinn að íta á.
 
